@@ -18,8 +18,9 @@ jam terbang belajar 1 Tahun
 ### 🎯 Roadmap & Pencapaian Belajar
 - [x] Python Core & CLI Applications
 - [x] Relational Database & SQL
-- [x] REST API & JSON Handling 
-- [x] Linux Terminal & Git Version 
+- [x] REST API & JSON Handling
+- [x] Linux Terminal
+- [x] Git Version
 - [ ] Eksplorasi fitur kolaborasi GitHub
 - [ ] Membangun projek Backend skala penuh
 
