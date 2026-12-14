@@ -1,8 +1,6 @@
-### Halo bro! 👋 Saya REVAL
+</>   ### Halo bro! 👋 Saya REVAL   </>
 
-Hallo saya pelajar baru umur 17 tahun yang sedang belajar mendalami **Python** & **Backend Engineer** 
-jam terbang belajar 1 Tahun
-
+Pelajar berusia 17 tahun dengan 1 tahun jam terbang mendalami Python dan Backend Engineering. Terbiasa membangun sistem langsung dari lingkungan terminal hingga integrasi database dan API. 🚀
 ---
 
 ### 🛠️ Tech Stack & Skills
@@ -30,3 +28,9 @@ jam terbang belajar 1 Tahun
 ![GitHub Stats](https://vercel.app)
 
 ![Top Langs](https://vercel.app)
+
+---
+
+🤝 Open for Collaboration & Coding Partner
+
+Sedang mencari partner belajar atau rekan tim untuk membangun projek backend bersama dari nol agar bisa berkembang dan bertukar pikiran. Jika sefrekuensi dan tertarik berkolaborasi, silakan hubungi lewat Tiktok: VL, username: x1001102 🚀
