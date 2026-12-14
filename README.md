@@ -1,16 +1,31 @@
-## Hi there 👋
+### Halo bro! 👋 Saya REVAL
 
-<!--
-**reval7670/reval7670** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hallo saya pelajar baru umur 17 tahun yang sedang belajar mendalami **Python** & **Backend Engineer** 
+jam terbang belajar 1 Tahun
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+![Python](https://shields.io)
+![SQLite / SQL](https://shields.io)
+![REST API](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Linux / Termux](https://shields.io)
+
+---
+
+### 🎯 Roadmap & Pencapaian Belajar
+- [x] Python Core & CLI Applications
+- [x] Relational Database & SQL
+- [x] REST API & JSON Handling 
+- [x] Linux Terminal & Git Version 
+- [ ] Eksplorasi fitur kolaborasi GitHub
+- [ ] Membangun projek Backend skala penuh
+
+---
+
+### 📊 Statistik GitHub Saya
+![GitHub Stats](https://vercel.app)
+
+![Top Langs](https://vercel.app)
